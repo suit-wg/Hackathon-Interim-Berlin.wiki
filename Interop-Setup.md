@@ -1,6 +1,6 @@
 # infrastructure
 
-[[graphics/hackathon_setup.png]]
+[[graphics/hackathon_setup3.png]]
 
 The planned infrastructure consist of a Raspberry Pi providing the main connectivity to the connected nodes.
 Nodes will be connected over ethernet or ieee802.15.4 to the Raspberry Pi. 
