@@ -2,12 +2,16 @@
 
 [[graphics/hackathon_setup3.png]]
 
-The planned infrastructure consist of a Raspberry Pi providing the main connectivity to the connected nodes.
-Nodes will be connected over ethernet or ieee802.15.4 to the Raspberry Pi. 
-The Raspberry Pi acts as gateway to the nodes, advertising a separate IPv6 prefix to both networks.
+The planned infrastructure consist of a Raspberry Pi hosting the firmware repository and providing connectivity to the local nodes.
 
 The Raspberry Pi acts as a repository for firmware binaries accessible over both CoAP and HTTP.
 Participants should be able to upload firmware to the Raspberry Pi to make it accessible to the nodes.
+
+Remote participants will be able to connect to the repository over both HTTP and CoAP.
+
+Locally Nodes will be connected over Ethernet or ieee802.15.4 to the Raspberry Pi. 
+It is also possible for participants to connect with their laptop to the setup and use their own device for communication with their nodes.
+The Raspberry Pi acts as gateway to the nodes, advertising a separate IPv6 prefix to each network.
 
 ### RIOT SUIT setup
 
