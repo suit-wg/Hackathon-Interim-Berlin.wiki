@@ -13,6 +13,12 @@ Locally Nodes will be connected over Ethernet or ieee802.15.4 to the Raspberry P
 It is also possible for participants to connect with their laptop to the setup and use their own device for communication with their nodes.
 The Raspberry Pi acts as gateway to the nodes, advertising a separate IPv6 prefix to each network.
 
+#### Repository
+
+The repository is accessible at [http://[2001:470:749d:1003::11]/](http://[2001:470:749d:1003::11]/) (hostname pending...). Files can be uploaded and are accessible over both coap and http. The file size is capped at 1MB to limit the possibility of abuse. Both the filename and the content needs to be unique between uploaded files. Files are accessible over CoAP by their sha1 digest capped at 8 bytes (16 hex chars). It is also possible to let the server post the file to your device over CoAP, using block1 transfers when necessary.  At this moment the "cose sign" checkbox is not yet functional.
+
+Source code of the application can be found [here](https://github.com/suit-wg/SUIT-repository-manager). During the hackathon features can be requested as issue or directly supplied as pull request.
+
 ### RIOT SUIT setup
 
 The RIOT implementation plans to use a setup for OTA updates consisting of a [SAMR21-xpro](https://github.com/RIOT-OS/RIOT/wiki/Board:-Samr21-xpro) board connected over wireless ieee802.15.4/6lowpan.
