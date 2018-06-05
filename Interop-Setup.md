@@ -21,7 +21,7 @@ Source code of the application can be found [here](https://github.com/suit-wg/SU
 
 #### Technical details
 
-*Repository website*: [http://repo.riot-labs.de](http://repo.riot-labs.de)
+*Repository website*: [http://repo.riot-labs.de](http://repo.riot-labs.de) (*IPv6-ony!*)
 
 ##### Network information
 
