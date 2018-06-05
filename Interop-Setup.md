@@ -27,14 +27,16 @@ Source code of the application can be found [here](https://github.com/suit-wg/SU
 
   - Participant wired:
     - 2001:470:749d:1002::1/64
-    - switch port 2-6,13-18
+    - switch port 2-6,13-18 (left block)
   - Node wired:
     - 2001:470:749d:1001::1/64
-    - switch port 7-12,19-24
+    - switch port 7-12,19-24 (right block)
   - ieee802.15.4
     - 2001:470:749d:2::1/64
     - channel 26 page 0
     - Pan ID `0x0023`
+
+Participant and node network is separated to prevent laptop from unintentionally interfering with the nodes and vice versa.
 
 ### RIOT SUIT setup
 
