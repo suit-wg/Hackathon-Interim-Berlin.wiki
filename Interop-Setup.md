@@ -19,6 +19,23 @@ The repository is accessible at [http://repo.riot-labs.de](http://repo.riot-labs
 
 Source code of the application can be found [here](https://github.com/suit-wg/SUIT-repository-manager). During the hackathon features can be requested as issue or directly supplied as pull request.
 
+#### Technical details
+
+*Repository website*: [http://repo.riot-labs.de](http://repo.riot-labs.de)
+
+##### Network information
+
+  - Participant wired:
+    - 2001:470:749d:1002::1/64
+    - switch port 2-6,13-18
+  - Node wired:
+    - 2001:470:749d:1001::1/64
+    - switch port 7-12,19-24
+  - ieee802.15.4
+    - 2001:470:749d:2::1/64
+    - channel 26 page 0
+    - Pan ID `0x0023`
+
 ### RIOT SUIT setup
 
 The RIOT implementation plans to use a setup for OTA updates consisting of a [SAMR21-xpro](https://github.com/RIOT-OS/RIOT/wiki/Board:-Samr21-xpro) board connected over wireless ieee802.15.4/6lowpan.
