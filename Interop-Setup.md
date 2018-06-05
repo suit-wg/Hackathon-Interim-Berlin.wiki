@@ -15,7 +15,7 @@ The Raspberry Pi acts as gateway to the nodes, advertising a separate IPv6 prefi
 
 #### Repository
 
-The repository is accessible at [http://[2001:470:749d:1003::11]/](http://[2001:470:749d:1003::11]/) (hostname pending...). Files can be uploaded and are accessible over both coap and http. The file size is capped at 1MB to limit the possibility of abuse. Both the filename and the content needs to be unique between uploaded files. Files are accessible over CoAP by their sha1 digest capped at 8 bytes (16 hex chars). It is also possible to let the server post the file to your device over CoAP, using block1 transfers when necessary.  At this moment the "cose sign" checkbox is not yet functional.
+The repository is accessible at [http://repo.riot-labs.de](http://repo.riot-labs.de). Files can be uploaded and are accessible over both coap and http. The file size is capped at 1MB to limit the possibility of abuse. Both the filename and the content needs to be unique between uploaded files. Files are accessible over CoAP by their sha1 digest capped at 8 bytes (16 hex chars). It is also possible to let the server post the file to your device over CoAP, using block1 transfers when necessary.  At this moment the "cose sign" checkbox is not yet functional.
 
 Source code of the application can be found [here](https://github.com/suit-wg/SUIT-repository-manager). During the hackathon features can be requested as issue or directly supplied as pull request.
 
